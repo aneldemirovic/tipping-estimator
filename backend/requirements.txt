@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+requests
+numpy
+pandas
+scikit-learn==1.6.1
+joblib
+python-multipart
+
